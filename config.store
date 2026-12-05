@@ -14,3 +14,9 @@ file = C Playground.bin
 name = HomeBrew Launcher Alpha
 version = a0.0.1
 }
+
+{
+file = Customize.bin
+name = Sys Appearance PATCH
+version = 1.0.0
+}
