@@ -5,7 +5,7 @@ Sileo Canary = true
 
 {
 file = Appearance.bin
-name = Sys Appearance
+name = aMenu canary (old)
 version = 1.0.0
 }
 
@@ -16,7 +16,7 @@ version = a0.0.1
 }
 
 {
-file = Customize.bin
-name = Sys Appearance PATCH
-version = 1.0.1
+file = aMenu++.bin
+name = aMenu++
+version = 1.0.2
 }
