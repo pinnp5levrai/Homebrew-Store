@@ -1,0 +1,16 @@
+{
+Store Name = HomeBrew Store
+Sileo Canary = true
+}
+
+{
+file = Appearance.bin
+name = Sys Appearance
+version = 1.0.0
+}
+
+{
+file = C Playground.bin
+name = HomeBrew Launcher Alpha
+version = a0.0.1
+}
