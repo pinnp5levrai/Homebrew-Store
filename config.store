@@ -28,5 +28,9 @@ name = CoreScope
 version = 1.0.0
 description = this CPU-Z but for AuroraOS :)
 }
-{}
+{
+file = Snake-pre.bon
+name = Snake-Canary
+version = pre-1.1
+}
 
